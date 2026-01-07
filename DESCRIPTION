@@ -31,7 +31,7 @@ BugReports: https://github.com/luca-scr/GA/issues
 Repository: CRAN
 ByteCompile: true
 NeedsCompilation: yes
-Packaged: 2026-01-07 09:36:32 UTC; luca
+Packaged: 2026-01-07 10:12:21 UTC; luca
 Author: Luca Scrucca [aut, cre] (ORCID:
     <https://orcid.org/0000-0003-3826-0484>)
 Maintainer: Luca Scrucca <luca.scrucca@unibo.it>
